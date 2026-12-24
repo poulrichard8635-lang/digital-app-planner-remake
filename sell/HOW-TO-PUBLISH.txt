@@ -1,0 +1,6 @@
+1. Put the contents of the "web" folder on any static web host with https (for example Netlify, Cloudflare Pages, or your own hosting).
+2. Open the address on your phone, add it to your home screen, and try it with the internet off.
+3. Put that address in the start-here PDF where it says PASTE YOUR APP LINK HERE (ask Claude to do this and it will remake the PDF).
+4. On Etsy, upload both files from the "buyer" folder as the digital download, the six pictures and Daybloom-etsy-15s.mp4 from "images", and the text from LISTING.txt.
+Note: anyone who has the link can use the app. Blocking shared links needs a login system.
+Before launch: check that the name Daybloom is free to use (trade mark registry and Etsy search).

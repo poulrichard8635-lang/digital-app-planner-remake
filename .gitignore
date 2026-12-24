@@ -1,0 +1,15 @@
+# build output (recreate with the steps in README.md)
+/index.html
+/sell/web/
+/sell/buyer/
+/sell/images/
+/video/*.mp4
+*.zip
+# never commit
+node_modules/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+daybloom-backup*.json
